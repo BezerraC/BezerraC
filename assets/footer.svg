@@ -1,0 +1,42 @@
+<svg width="1000" height="250" viewBox="0 0 1000 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style><![CDATA[
+    .cta {
+      font-family: "Poppins", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 54px;
+      font-weight: 600;
+      letter-spacing: -1.8px;
+      fill: #ffffff;
+    }
+    .sub {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      fill: #888888;
+    }
+    .meta {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11.5px;
+      font-weight: 400;
+      fill: #cccccc;
+    }
+    .arrow { animation: nudge 2.2s ease-in-out infinite; }
+    @keyframes nudge {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(5px); }
+    }
+  ]]></style>
+
+  <rect width="1000" height="250" rx="16" fill="#0c0c0c"/>
+  <rect x="0.5" y="0.5" width="999" height="249" rx="15.5" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <text x="500" y="96" text-anchor="middle" class="cta">Vamos Criar</text>
+  <text x="500" y="152" text-anchor="middle" class="cta">Algo Incrível</text>
+  <text x="500" y="186" text-anchor="middle" class="sub">Juntos, nós podemos fazer a real diferença</text>
+
+  <line x1="36" y1="210" x2="964" y2="210" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="36" y="234" class="meta">Envie sua mensagem</text>
+  <g class="arrow">
+    <text x="160" y="234" class="meta">→</text>
+  </g>
+  <text x="964" y="234" text-anchor="end" class="meta">agencycbezerra@gmail.com</text>
+</svg>

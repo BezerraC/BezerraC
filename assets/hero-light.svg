@@ -1,0 +1,124 @@
+<svg width="1000" height="360" viewBox="0 0 1000 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <clipPath id="card">
+      <rect width="1000" height="360" rx="16"/>
+    </clipPath>
+    <clipPath id="tickerClip">
+      <rect x="0" y="0" width="1000" height="32"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .ticker-text {
+      font-family: "Poppins", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.4px;
+      fill: #d4d4d4;
+    }
+    .ticker-bold { font-weight: 700; fill: #ffffff; }
+    .nav {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      fill: #1a1a1a;
+    }
+    .pill-text {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11.5px;
+      font-weight: 500;
+      fill: #0c0c0c;
+    }
+    .hero-title {
+      font-family: "Poppins", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 92px;
+      font-weight: 600;
+      letter-spacing: -3px;
+      fill: #0c0c0c;
+    }
+    .hero-sub {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      fill: #555555;
+    }
+    .corner {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 11.5px;
+      font-weight: 400;
+      fill: #333333;
+    }
+
+    .marquee-track { animation: marquee 26s linear infinite; }
+    .arrow-bob { animation: bob 2.2s ease-in-out infinite; }
+    .logo-b1 { animation: breathe 4.5s ease-in-out infinite; }
+    .logo-b2 { animation: breathe 4.5s ease-in-out infinite 0.35s; }
+    .logo-b3 { animation: breathe 4.5s ease-in-out infinite 0.7s; }
+    .title-float { animation: subtleFloat 6s ease-in-out infinite; }
+
+    @keyframes marquee {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-980px); }
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(4px); }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.45; }
+    }
+    @keyframes subtleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+  ]]></style>
+
+  <g clip-path="url(#card)">
+    <!-- Canvas (#EBEBEB igual ao site) -->
+    <rect width="1000" height="360" fill="#ebebeb"/>
+
+    <!-- Top Minimal Black Ticker Bar -->
+    <g clip-path="url(#tickerClip)">
+      <rect x="0" y="0" width="1000" height="32" fill="#000000"/>
+      <g class="marquee-track">
+        <text x="0" y="20" class="ticker-text">
+          Agência Criativa de Software  ·  <tspan class="ticker-bold">Softwares sob medida</tspan>  ·  Websites  ·  Web Apps  ·  IA de Voz  ·  Automações  ·  <tspan class="ticker-bold">cbezerra.com</tspan>  ·  Agência Criativa de Software  ·  <tspan class="ticker-bold">Softwares sob medida</tspan>  ·  Websites  ·  Web Apps  ·  IA de Voz  ·  Automações  ·  <tspan class="ticker-bold">cbezerra.com</tspan>  ·
+        </text>
+      </g>
+    </g>
+
+    <!-- Minimal Header: Logo CBezerra (3-block C) -->
+    <g transform="translate(36, 56)">
+      <rect class="logo-b1" x="8" y="0" width="16" height="8" fill="#0c0c0c"/>
+      <rect class="logo-b2" x="0" y="8" width="8" height="8" fill="#0c0c0c"/>
+      <rect class="logo-b3" x="8" y="16" width="16" height="8" fill="#0c0c0c"/>
+    </g>
+
+    <!-- Center Nav -->
+    <text x="500" y="72" text-anchor="middle" class="nav">Index,    Portfólio,    A Agência</text>
+    <line x1="421" y1="76" x2="452" y2="76" stroke="#0c0c0c" stroke-width="1"/>
+
+    <!-- Pill Button -->
+    <rect x="878" y="54" width="86" height="28" rx="14" stroke="#0c0c0c" stroke-width="1.2"/>
+    <text x="921" y="72" text-anchor="middle" class="pill-text">Conversar</text>
+
+    <!-- Center Editorial Hero -->
+    <g class="title-float">
+      <text x="500" y="210" text-anchor="middle" class="hero-title">Carlos Bezerra</text>
+    </g>
+    <text x="500" y="246" text-anchor="middle" class="hero-sub">Dando vida às marcas</text>
+    <text x="500" y="268" text-anchor="middle" class="hero-sub">por meio de soluções criativas no digital</text>
+
+    <!-- Bottom Minimal Metadata -->
+    <line x1="36" y1="312" x2="964" y2="312" stroke="#0c0c0c" stroke-opacity="0.1"/>
+    <g class="arrow-bob">
+      <text x="38" y="338" class="corner">↓</text>
+    </g>
+    <text x="56" y="338" class="corner">Role para explorar</text>
+    <text x="962" y="338" text-anchor="end" class="corner">Carlos Bezerra  ·  Software Engineer</text>
+
+    <!-- Subtle Frame Border -->
+    <rect x="0.5" y="0.5" width="999" height="359" rx="15.5" stroke="#0c0c0c" stroke-opacity="0.12"/>
+  </g>
+</svg>
